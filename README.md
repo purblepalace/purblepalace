@@ -2,14 +2,14 @@
 
 ### hii, i'm purble!
 
-welcome to the palace ✦ i'm a hyena who makes small, cute things for the web and the linux desktop. most of them exist because i wanted one and nobody had made it yet.
+welcome to the palace ✦ i'm a hyena who makes small, cute things for the web and linux. fuck windows. most of them exist because i wanted one and nobody had made it yet.
 
 ### what i use
 
-- **crystal + kemal**: my favourite, most of my new stuff is in this
+- **crystal + kemal**: my favourite, most of my new stuff is in this!!
 - **python + flask**: bots, scripts and older sites
 - **html, css + a little js**: i will happily rebuild a whole game menu in css
-- **godot**: for when it should be a game instead
+- **godot**: i make the game sometime
 - **sqlite**: under nearly everything
 
 <br clear="right" />
